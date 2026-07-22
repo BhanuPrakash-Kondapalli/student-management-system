@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Add Student</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Add Student</h2>
+
+<form action="{{ url_for('add_student') }}" method="POST">
+
+<label>Name</label>
+
+<input
+type="text"
+name="name"
+placeholder="Enter Name"
+required>
+
+<label>Age</label>
+
+<input
+type="number"
+name="age"
+placeholder="Enter Age"
+required>
+
+<label>Course</label>
+
+<input
+type="text"
+name="course"
+placeholder="Enter Course"
+required>
+
+<button type="submit">
+Save Student
+</button>
+
+</form>
+
+<br>
+
+<a href="{{ url_for('view_students') }}">
+🏠 Back to Students
+</a>
+
+</div>
+
+</body>
+
+</html>
